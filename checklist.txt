@@ -1,0 +1,17 @@
+Checklist:
+
+Python version
+python --version
+
+venv active
+.venv/scripts/activate
+
+Django version
+py -m django --version
+
+runserver working 
+py .\manage.py runserver
+http://127.0.0.1:8000/
+
+Git remote set.
+git remote add origin https://github.com/shandylripalda/assignment02.git
